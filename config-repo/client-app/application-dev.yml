@@ -1,0 +1,15 @@
+# Конфигурация для dev профиля
+app:
+  config:
+    message: "Hello from DEV profile!"
+    environment: "development"
+    debug: true
+
+spring:
+  h2:
+    console:
+      enabled: true
+
+logging:
+  level:
+    com.example.configclient: DEBUG

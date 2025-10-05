@@ -1,0 +1,9 @@
+# Локальные настройки, которые могут быть переопределены Config Server
+app:
+  local:
+    property: "This is local property"
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
