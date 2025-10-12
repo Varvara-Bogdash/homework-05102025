@@ -1,0 +1,12 @@
+app:
+  config:
+    message: "Hello from PRODUCTION environment!"
+    environment: "production"
+    debug: false
+
+server:
+  port: 8081
+
+logging:
+  level:
+    com.example.configclient: INFO

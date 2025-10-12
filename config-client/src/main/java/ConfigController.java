@@ -25,9 +25,6 @@ public class ConfigController {
     @Value("${app.common.message:Default Common Message}")
     private String commonMessage;
 
-    @Value("${app.common.version:1.0.0}")
-    private String commonVersion;
-
     @GetMapping("/config")
     public Map<String, String> getConfig() {
         Map<String, String> config = new HashMap<>();
@@ -36,7 +33,6 @@ public class ConfigController {
         config.put("configMessage", configMessage);
         config.put("configSecret", configSecret);
         config.put("commonMessage", commonMessage);
-        config.put("commonVersion", commonVersion);
 
         return config;
     }
@@ -44,14 +40,5 @@ public class ConfigController {
     @GetMapping("/message")
     public String getMessage() {
         return configMessage;
-    }
-
-    @GetMapping("/info")
-    public Map<String, String> getInfo() {
-        Map<String, String> info = new HashMap<>();
-        info.put("name", appName);
-        info.put("version", commonVersion);
-        info.put("description", appDescription);
-        return info;
     }
 }
